@@ -1,0 +1,47 @@
+{
+  /**
+   * The Console will use this ADM passphrase by default.
+   * See 'Installing and configuring' in Readme for details.
+   */
+  "passphrase": "distance expect praise frequent..",
+
+  /* Choose 'mainnet' or 'testnet' */
+  "network": "testnet",
+
+  /* Port used to run RPC server */
+  "rpc": {
+    "port": 5080
+  },
+
+  /* Additionally, you can specify what ADM nodes to use */
+  "networks": {
+    "testnet": {
+      "nodes": [
+        {
+          "ip": "127.0.0.1",
+          "protocol": "http",
+          "port": 36667
+        }
+      ]
+    },
+    "mainnet": {
+      "nodes": [
+        {
+          "ip": "clown.adamant.im",
+          "protocol": "https",
+          "port": ""
+        },
+        {
+          "ip": "lake.adamant.im",
+          "protocol": "https",
+          "port": ""
+        },
+        {
+          "ip": "endless.adamant.im",
+          "protocol": "https",
+          "port": ""
+        }
+      ]
+    }
+  }
+}
